@@ -513,3 +513,7 @@ This project is available for educational and personal development purposes. Add
 <p align="center">
   **ApplyTrail** – Every application has a story. Keep yours organized. 🚀
 </p>
+## System Architecture
+
+![ApplyTrail Architecture](docs/applytrail-architecture.png)
+
