@@ -1,172 +1,114 @@
-\# Code0 Development Activities
+\# Code0 Usage Documentation
 
 
 
-This document describes how Code0 was used during the development of ApplyTrail, a MERN-based job application tracking application.
+This document describes how Code0 was used during the development of ApplyTrail, a MERN stack job application tracker.
 
 
 
-\## 1. Backend Architecture and API Planning
+Code0 assisted with understanding the starter project, planning the application architecture, identifying configuration issues, preparing implementation plans, and reviewing code.
 
 
 
-\*\*Development activity:\*\* Planned the Express.js and MongoDB backend structure using Code0 Planned Mode.
+\## Development Activities
 
 
 
-\*\*How Code0 helped:\*\*
+| Activity | How Code0 helped | What I verified | Outcome |
 
-\- Helped organize the backend into configuration, models, controllers, routes and middleware.
+|---|---|---|---|
 
-\- Assisted in planning the Application schema and REST API endpoints.
+| Explored the starter project | Listed folders and read existing project files | Compared the structure with VS Code Explorer | Understood the existing project structure |
 
-\- Helped define the application status values: Wishlist, Applied, Interview, Offer and Rejected.
+| Planned the backend | Proposed the Mongoose model, Express routes, API structure, and file organization | Reviewed the plan and narrowed it to the required implementation steps | Approved backend plan |
 
+| Checked MongoDB configuration | Identified a duplicated `MONGO\_URI=` prefix in the MongoDB connection configuration | Opened `.env` and corrected the MongoDB connection string | Corrected the MongoDB URI configuration |
 
+| Planned validation and error handling | Suggested required-field validation, status validation, URL validation, ObjectId checks, appropriate HTTP responses, and centralized error handling | Reviewed the proposed validation cases | Established backend validation requirements |
 
-\*\*Independent verification:\*\*
+| Attempted the backend build | Tried to carry out the approved implementation plan, but edits were refused after approval | Checked whether the expected files had changed | Implementation attempt remained unresolved; code was handled separately |
 
-\- Reviewed the proposed project structure and implementation plan.
+| Planned the frontend | Proposed a React and Vite frontend with application forms, API integration, editing, deletion, and status-based listing | Reviewed the proposed component structure and workflow | Established the frontend implementation plan |
 
-\- Checked the model fields and API requirements against the application workflow.
+| Prepared test cases | Suggested tests for application CRUD operations, validation, and API behavior using the Node.js test runner and Supertest | Reviewed the test files; did not independently verify a passing test run | Test cases were prepared, but successful execution was not confirmed |
 
+| Reviewed the code | Used code review and bug-investigation workflows to identify potential issues | Examined relevant code and changes | Helped identify areas requiring correction or further verification |
 
 
-\*\*Outcome:\*\* Established a structured backend implementation plan.
 
+\## Code0 Workflows Used
 
 
-\## 2. Input Validation and Error Handling
 
+The following Code0 workflows were used during development:
 
 
-\*\*Development activity:\*\* Improved backend validation and error handling with Code0 Planned Mode.
 
+\- \*\*Planned Mode:\*\* Used to understand the existing project and plan backend and frontend architecture before implementation.
 
+\- \*\*Normal Mode:\*\* Used to inspect configuration and review existing code.
 
-\*\*How Code0 helped:\*\*
+\- \*\*Test Writer Agent:\*\* Used to prepare backend test cases.
 
-\- Helped identify validation requirements for company, role, status and job URL fields.
+\- \*\*PR Reviewer Agent:\*\* Used to review code changes and identify potential problems.
 
-\- Planned consistent handling of invalid IDs, missing records and unexpected errors.
+\- \*\*Bug Hunter:\*\* Used as a workflow for investigating errors and debugging issues.
 
-\- Helped organize centralized error responses.
 
 
+\## Configuration Issue Identified
 
-\*\*Independent verification:\*\*
 
-\- Reviewed the validation rules and expected HTTP status codes.
 
-\- Checked the proposed error responses against invalid and missing input scenarios.
+One of the configuration issues identified during development involved the MongoDB connection string.
 
 
 
-\*\*Outcome:\*\* Improved the consistency and reliability of backend request handling.
+The connection configuration contained an incorrectly duplicated `MONGO\_URI=` prefix.
 
 
 
-\## 3. React Frontend Development
+The expected format was:
 
 
 
-\*\*Development activity:\*\* Planned and implemented the React frontend using Code0 Planned Mode.
+```env
 
+MONGO\_URI=mongodb+srv://username:password@cluster-url/database-name
 
+```
 
-\*\*How Code0 helped:\*\*
 
-\- Assisted with component planning for the application form, application cards and application list.
 
-\- Helped plan API communication between React and Express.
+The `.env` configuration was inspected and corrected. Actual database connectivity should only be considered verified when a successful connection has been observed.
 
-\- Covered adding, editing, deleting and updating application statuses.
 
 
+\## Verification and Limitations
 
-\*\*Independent verification:\*\*
 
-\- Reviewed the component structure and API integration.
 
-\- Checked the main user workflows, including form submission and status updates.
+\- Project structure was inspected using Code0 and VS Code.
 
+\- Backend and frontend plans were reviewed.
 
+\- MongoDB URI configuration was corrected.
 
-\*\*Outcome:\*\* Developed the frontend workflow for managing job and internship applications.
+\- Test files were prepared, but a successful test run was not independently confirmed.
 
+\- The attempted Code0 implementation did not complete as expected, so implementation changes were handled separately.
 
+\- No claim is made that every proposed workflow or feature was independently tested.
 
-\## 4. Test Development and Backend Verification
 
 
+\## Conclusion
 
-\*\*Development activity:\*\* Used the Code0 Test Writer Agent to assist with backend test development.
 
 
+Code0 was used as a development assistance tool throughout the ApplyTrail project. It helped with project exploration, architecture planning, configuration troubleshooting, test preparation, and code review.
 
-\*\*How Code0 helped:\*\*
 
-\- Helped plan tests for creating, listing, updating and deleting applications.
 
-\- Included validation scenarios such as missing fields and invalid statuses.
-
-\- Covered malformed IDs and requests for records that do not exist.
-
-
-
-\*\*Independent verification:\*\*
-
-\- Reviewed the test cases and expected responses.
-
-\- Distinguished between application-code issues and test-environment issues.
-
-
-
-\*\*Outcome:\*\* Prepared test coverage for important application workflows. Actual test execution results should be reported separately.
-
-
-
-\## 5. Code Review and Bug Investigation
-
-
-
-\*\*Development activity:\*\* Used Code0 Normal Mode, the PR Reviewer Agent and Bug Hunter during review and debugging.
-
-
-
-\*\*How Code0 helped:\*\*
-
-\- Reviewed the implementation for potential bugs and missing error handling.
-
-\- Helped identify areas that needed improvement.
-
-\- Supported investigation of errors by examining their causes and suggesting focused fixes.
-
-
-
-\*\*Independent verification:\*\*
-
-\- Reviewed suggested changes before accepting them.
-
-\- Inspected code changes and checked the affected functionality.
-
-
-
-\*\*Outcome:\*\* Improved code clarity and helped resolve implementation issues while retaining manual review of changes.
-
-
-
-\---
-
-
-
-\## Overall Experience
-
-
-
-Code0 was used during planning, implementation, testing and code review. Its suggestions were reviewed before being accepted. Application behavior, validation requirements and code changes were independently inspected during development.
-
-
-
-The final application is a single-user job application tracker built using MongoDB, Express.js, React.js and Node.js.
+The development process also involved manually inspecting project files and checking configuration changes to ensure that the final repository documentation accurately reflects the work performed.
 
