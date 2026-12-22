@@ -517,3 +517,8 @@ This project is available for educational and personal development purposes. Add
 
 ![ApplyTrail Architecture](docs/applytrail-architecture.png)
 
+
+## Application Dashboard
+
+![ApplyTrail Dashboard](docs/app.png)
+
